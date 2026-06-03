@@ -1,0 +1,2 @@
+🚨 [ALERT] [2026-06-02 19:05:29] | THREAT: SQL Injection Attempt Detected | PAYLOAD: "admin' OR '1'='1" | STATUS: BLOCKED & LOGGED
+🚨 [ALERT] [2026-06-02 19:05:29] | THREAT: SQL Injection Attempt Detected | PAYLOAD: "' UNION SELECT username, password FROM users --" | STATUS: BLOCKED & LOGGED
